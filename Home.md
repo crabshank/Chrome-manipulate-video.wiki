@@ -1,3 +1,7 @@
+Deform a video such that its corners line up with the draggable corners overlaying it.
+
+***
+
 Just click the popup to scan the page for video.
 
 The corners will appear over the video, you can drag to move them or, double click or hold Ctrl before clicking the mouse to reset them all.
