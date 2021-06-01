@@ -23,3 +23,7 @@ The corners will appear over the video, you can drag to move them or, double cli
 If you hold down the 'alt' key whilst dragging a corner:
 
 Top/Bottom corner -> Both top/bottom corners will move in tandem towards the centre of the video.
+
+Pressing Ctrl + Shift + Dead (`):
+
+Switches between adjusted and unadjusted perspective.
