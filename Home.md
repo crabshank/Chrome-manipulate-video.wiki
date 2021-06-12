@@ -20,9 +20,11 @@ Just click the popup to scan the page for video.
 
 The corners will appear over the video, you can drag to move them or, double click or hold Ctrl before clicking the mouse to reset them all.
 
-If you hold down the 'alt' key whilst dragging a corner:
+By default, whilst dragging a corner:
 
 Top/Bottom corner -> Both top/bottom corners will move in tandem towards the centre of the video.
+
+Holding the Alt key will disable this.
 
 Pressing Ctrl + Shift + Dead (`):
 
